@@ -1,0 +1,7 @@
+<?php require('partials/head.php') ?>
+<?php require('partials/nav.php') ?>
+<?php require('partials/banner.php') ?>
+  <main>
+    <p>Services</p>
+  </main>
+<?php require('partials/foot.php') ?>
