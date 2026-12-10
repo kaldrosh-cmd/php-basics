@@ -5,4 +5,3 @@
     <p>About us</p>
   </main>
 <?php require('partials/foot.php') ?>
-ś
